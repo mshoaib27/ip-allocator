@@ -1,0 +1,22 @@
+{
+  "customers": [
+    {
+      "envs": {
+        "1": {
+          "servers": [
+            11,
+            12
+          ]
+        }
+      },
+      "id": 1,
+      "name": "shoaib"
+    },
+    {
+      "envs": {},
+      "id": 2,
+      "name": "kishore"
+    }
+  ],
+  "next_customer_id": 3
+}
