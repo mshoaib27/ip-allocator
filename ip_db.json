@@ -7,16 +7,18 @@
             11,
             12
           ]
+        },
+        "6": {
+          "servers": [
+            11,
+            12,
+            13
+          ]
         }
       },
-      "id": 1,
-      "name": "shoaib"
-    },
-    {
-      "envs": {},
-      "id": 2,
-      "name": "kishore"
+      "id": 3,
+      "name": "Shoaib"
     }
   ],
-  "next_customer_id": 3
+  "next_customer_id": 4
 }
